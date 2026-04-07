@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 import { Send, Bot, Heart, Lightbulb } from 'lucide-react-native';
 
-const API_KEY = "AIzaSyB_77CbnQbewSWLCOch44pZkM3lCHOhcSc"; // IMPORTANT: Replace with your key
+const API_KEY = ""
 
 interface Message {
   id: string;
